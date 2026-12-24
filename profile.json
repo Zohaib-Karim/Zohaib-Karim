@@ -1,0 +1,57 @@
+{
+  "headlines": [
+    "Turning data into useful tools.",
+    "Exploring AI, machine learning, and analytics.",
+    "Building projects across web and data."
+  ],
+  "accent": "#8b6cff",
+  "username": "Zohaib-Karim",
+  "projects": [
+    {
+      "language_color": "#3178c6",
+      "description": "A student growth tracking system for NGOs to monitor learning outcomes.",
+      "language": "TypeScript",
+      "repo": "Impact-Score--NGO-Student-Growth-Tracker"
+    },
+    {
+      "language_color": "#3572A5",
+      "description": "Checks how well a resume matches a given job description.",
+      "language": "Python",
+      "repo": "ML-Based-Resume-Analyzer"
+    },
+    {
+      "language_color": "#DA5B0B",
+      "description": "Analyzes retail shopping trends with an end-to-end data analytics workflow.",
+      "language": "Jupyter Notebook",
+      "repo": "Customer-Trend-Data-Analysis"
+    },
+    {
+      "language_color": "#3178c6",
+      "description": "A tool for transcribing speech to text.",
+      "language": "TypeScript",
+      "repo": "Automatic-Speech-Recognition"
+    }
+  ],
+  "work_subtitle": "selected projects",
+  "roles": [
+    "CS undergraduate",
+    "AI / machine learning",
+    "data science"
+  ],
+  "name": "Syed Zohaib Karim",
+  "links": [],
+  "chips": [
+    "building with data",
+    "exploring AI"
+  ],
+  "about": "Computer Science and Engineering undergraduate interested in Artificial Intelligence, Machine Learning, Data Science, and Data Analytics. I build projects that explore these areas, from resume analysis to student growth tracking.",
+  "tools": [
+    "py",
+    "ts",
+    "js",
+    "cpp",
+    "c",
+    "matlab"
+  ],
+  "now": "exploring AI, machine learning, and data analytics."
+}
